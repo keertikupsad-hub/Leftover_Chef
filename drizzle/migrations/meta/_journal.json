@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796313224627,
+      "tag": "0000_leftover_chef_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796313757537,
+      "tag": "0001_restrict_donations_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796315685870,
+      "tag": "0002_auto_remove_expired_foods",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796408205692,
+      "tag": "0003_food_images",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796408337896,
+      "tag": "0004_lock_food_images",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796447494074,
+      "tag": "0005_create_push_subscriptions",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796447511699,
+      "tag": "0006_create_reminder_deliveries",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796447532097,
+      "tag": "0007_schedule_expiry_reminders",
+      "breakpoints": true
+    }
+  ]
+}
