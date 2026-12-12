@@ -1,0 +1,16 @@
+Qwert@29325
+https://lovable.dev/projects/ea950a16-7d2c-469c-932b-eb8bbd59015b?preview-path=%2Fdashboard
+
+
+abc@Qwe234- pixabay.com
+
+
+
+
+
+cd "C:\Users\Moulya S\Downloads\freshfirst-food-saver-main-updated (1)\freshfirst-food-saver-main"
+npm run dev -- --host 127.0.0.1
+
+
+
+youtube api- AIzaSyAdIOUV54sL5Gx7BTHEkVhpAhJl7NbxqpY
